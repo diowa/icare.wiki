@@ -1,6 +1,6 @@
 # Deploy on heroku
 
-A fast guide on how to deploy icare and forks on heroku
+A fast guide on how to deploy icare on [heroku](http://heroku.com)
 
 * Create production environment
 ```
