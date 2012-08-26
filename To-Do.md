@@ -1,6 +1,6 @@
 ### Top Priority
 * Server side route generation
-* Async facebook profile matching / caching. Do not store too much data in local database if possible
+* Async facebook profile matching / caching. (trying to not store too much data in our local database)
 * Specs and Features
 * License file
 * Timezone management
