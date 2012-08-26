@@ -1,6 +1,6 @@
-# Deploy on heroku
+# Deploy on Heroku
 
-A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
+A fast guide on how to deploy icare on [heroku](http://www.heroku.com), with [heroku-toolbelt](https://toolbelt.heroku.com/)
 
 Replace ```appname``` with a name of your choice
  
