@@ -1,4 +1,5 @@
 ### Top Priority
+* Conversations, notifications and references
 * Server side route generation
 * Async facebook profile matching / caching. (trying to not store too much data in our local database)
 * Specs and Features
