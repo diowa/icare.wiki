@@ -48,7 +48,7 @@ heroku config:add FACEBOOK_SECRET=xxx
 
 7. Setup Google Analytics (if needed)
 ```
-heroku config:add GOOGLE_ANALYTICS_IDL=UA-XXXXXXXX-X
+heroku config:add GOOGLE_ANALYTICS_ID=UA-XXXXXXXX-X
 ```
 
 8. Push!
