@@ -65,7 +65,3 @@ heroku run rake db:mongoid:create_indexes db:seed
 
 ## Notes
 On free Heroku hosting, the "Share on Facebook Timeline" feature will not work. You need at least one background process (*worker dyno*). Check [Heroku Pricing](http://www.heroku.com/pricing/) for more information about worker dynos.
-
-
-## Facebook Open Graph configuration
-Check our wiki page: [[Setup Facebook Open Graph]]
