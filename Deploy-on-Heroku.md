@@ -41,6 +41,7 @@ heroku labs:enable user_env_compile
 ```
 heroku config:add APP_BASE_URL=http://appname.herokuapp.com/
 heroku config:add SECRET_TOKEN=xxx
+heroku config:add FACEBOOK_NAMESPACE=xxx
 heroku config:add FACEBOOK_APP_ID=xxx
 heroku config:add FACEBOOK_SECRET=xxx
 ```
