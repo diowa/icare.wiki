@@ -46,13 +46,18 @@ heroku config:add FACEBOOK_APP_ID=xxx
 heroku config:add FACEBOOK_SECRET=xxx
 ```
 
-7. Push!
+7. Setup Google Analytics (if needed)
+```
+heroku config:add GOOGLE_ANALYTICS_IDL=UA-XXXXXXXX-X
+```
+
+8. Push!
 ```
 git checkout master
 git push
 ```
 
-8. Create db indexes and populate db with some default objects
+9. Create db indexes and populate db with some default objects
 ```
 heroku run rake db:mongoid:create_indexes db:seed
 ```
@@ -60,3 +65,7 @@ heroku run rake db:mongoid:create_indexes db:seed
 
 ## Notes
 On free Heroku hosting, the "Share on Facebook Timeline" feature will not work. You need at least one background process (*worker dyno*). Check [Heroku Pricing](http://www.heroku.com/pricing/) for more information about worker dynos.
+
+
+## Facebook Open Graph configuration
+Check our wiki page: [[Setup Facebook Open Graph]]
