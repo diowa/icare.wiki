@@ -11,7 +11,7 @@ Download the [english locale file](https://github.com/diowa/icare/blob/master/co
 and translate it. If you feel more confortable with another language, download another file but there is no guarantee that it is updated to latest version.
 
 ### Other files
-Browse the [views folder](https://github.com/diowa/icare/tree/master/app/views) and look for translated views (they have the `en_US` extension)
+Some pages have a lot of text and need their own file. Browse the [views folder](https://github.com/diowa/icare/tree/master/app/views) and look for translated views (they have the `en_US` extension)
 
 ### Pull
 Make a pull request :)
