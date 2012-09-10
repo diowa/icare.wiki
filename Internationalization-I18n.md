@@ -13,6 +13,5 @@ and translate it. If you feel more confortable with another language, download a
 ### Other files
 Browse the [views folder](https://github.com/diowa/icare/tree/master/app/views) and look for translated views (they have the `en_US` extension)
 
-
 ### Pull
 Make a pull request :)
