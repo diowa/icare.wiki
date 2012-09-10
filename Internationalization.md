@@ -7,7 +7,7 @@ Download the defaults for your locales from [rails-i18n repository at Github](ht
 Download the [english locale file](https://github.com/diowa/icare/blob/master/config/locales/models/en-US.yml) and translate it. If you feel more comfortable with another language, download another file but there is no guarantee that it is updated to latest version.
 
 ### Views
-Download the [english locale file](https://github.com/diowa/icare/blob/master/config/locales/vies/en-US.yml) 
+Download the [english locale file](https://github.com/diowa/icare/blob/master/config/locales/views/en-US.yml) 
 and translate it. If you feel more confortable with another language, download another file but there is no guarantee that it is updated to latest version.
 
 ### Other files
