@@ -59,7 +59,7 @@ git push
 
 9. Create db indexes and populate db with some default objects
 ```
-heroku run rake db:mongoid:create_indexes db:seed
+heroku run rake db:seed db:mongoid:create_indexes
 ```
 
 
