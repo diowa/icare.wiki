@@ -1,4 +1,5 @@
 **icare** uses standard [Rails Internationalization (I18n) API](http://guides.rubyonrails.org/i18n.html).
+Translation in your language must follow Facebook's one (e.g.: in Italian, Likes = Apprezzamenti)
 
 ### Defaults
 Download the defaults for your locales from [rails-i18n repository at Github](https://github.com/svenfuchs/rails-i18n/tree/master/rails/locale)
