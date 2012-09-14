@@ -21,23 +21,18 @@ heroku create appname --remote production
 git config push.default tracking
 ```
 
-3. Set app to track master branch
-```
-git branch --set-upstream master production/master
-```
-
-4. Add add-ons
+3. Add add-ons
 ```
 heroku addons:add mongolab:starter
 heroku addons:add redistogo:nano
 ```
 
-5. Add plugins
+4. Add plugins
 ```
 heroku labs:enable user_env_compile
 ```
 
-6. Setup environment variables
+5. Setup environment variables
 ```
 heroku config:add APP_BASE_URL=http://appname.herokuapp.com/
 heroku config:add SECRET_TOKEN=xxx
@@ -46,20 +41,25 @@ heroku config:add FACEBOOK_APP_ID=xxx
 heroku config:add FACEBOOK_SECRET=xxx
 ```
 
-7. Setup Google Analytics (if needed)
+6. Setup Google Analytics (if needed)
 ```
 heroku config:add GOOGLE_ANALYTICS_ID=UA-XXXXXXXX-X
 ```
 
-8. Push!
+7. Push!
 ```
 git checkout master
-git push
+git push production master
 ```
 
-9. Create db indexes and populate db with some default objects
+8. Create db indexes and populate db with some default objects
 ```
 heroku run rake db:mongoid:create_indexes db:seed
+```
+
+9. Set up to track remote branch production/master from master. In this way you can simply launch ```git push``` from master branch instead of ```git push production master``` to deploy on heroku
+```
+git branch --set-upstream master production/master
 ```
 
 
