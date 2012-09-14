@@ -13,7 +13,7 @@ Replace ```appname``` with a name of your choice
  
 1. Setup a new application
 ```
-heroku create appname --stack cedar --remote production
+heroku create appname --remote production
 ```
 
 2. Enable branch tracking
