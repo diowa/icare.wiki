@@ -7,7 +7,7 @@ A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
 1. git: http://git-scm.com/
 2. Heroku Toolbelt: https://toolbelt.heroku.com/
 
-## Instructions
+## Instructions for a new application
 
 Replace ```appname``` with a name of your choice
  
@@ -62,9 +62,26 @@ heroku run rake db:mongoid:create_indexes db:seed
 git branch --set-upstream master production/master
 ```
 
+## Instructions for an existing application
+Replace ```appname``` with the name of the existing application. We suppose you already have forked this repository.
+
+1. Add the heroku remote
+```
+heroku git:remote -a appname
+```
+
+2. Enable branch tracking
+```
+git config push.default tracking
+```
+
+3. After pushing for the first time to production master, set up to track remote branch production/master from master
+```
+git branch --set-upstream master production/master
+```
 
 ## Notes
-On free Heroku hosting, the "Share on Facebook Timeline" feature will not work. You need at least one background process (*worker dyno*). Check [Heroku Pricing](http://www.heroku.com/pricing/) for more information about worker dynos.
+On free Heroku hosting, the "Share on Facebook Timeline" will use a background worker inside the web dyno, thanks to [defunkt/unicorn](/defunkt/unicorn) and [the following instructions from Diaspora](https://github.com/diaspora/diaspora/wiki/Installing-on-heroku)
 
 
 ## References
