@@ -81,7 +81,7 @@ git branch --set-upstream master production/master
 ```
 
 ## Notes
-On free Heroku hosting, the "Share on Facebook Timeline" will use a background worker inside the web dyno, thanks to [defunkt/unicorn](/defunkt/unicorn) and [the following instructions from Diaspora](https://github.com/diaspora/diaspora/wiki/Installing-on-heroku)
+On free Heroku hosting, the "Share on Facebook Timeline" will use a background worker inside the web dyno, by using [defunkt/unicorn](/defunkt/unicorn) and [the following instructions from Diaspora](https://github.com/diaspora/diaspora/wiki/Installing-on-heroku)
 
 
 ## References
