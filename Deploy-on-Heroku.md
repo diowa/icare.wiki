@@ -67,7 +67,7 @@ Replace ```appname``` with the name of the existing application. We suppose you 
 
 1. Add the heroku remote
 ```
-heroku git:remote -a appname
+heroku git:remote -a appname -r production
 ```
 
 2. Enable branch tracking
