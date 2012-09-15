@@ -13,7 +13,7 @@
 * Recurrent itineraries
 
 ### Low Priority
-* How to use video
+* How it works video
 * Best practices
 * Javascript profiling
 * Memory / queries optimization
