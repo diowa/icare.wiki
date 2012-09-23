@@ -19,4 +19,4 @@
 * Memory / queries optimization
 
 ### Future Extensions
-* Polylines implementation in mongoid_geospatial
+* <s>Polylines implementation in mongoid_geospatial</s>
