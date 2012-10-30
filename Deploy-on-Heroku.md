@@ -29,7 +29,7 @@ heroku addons:add redistogo:nano
 
 4. Add plugins
 ```
-heroku labs:enable user_env_compile
+heroku labs:enable user-env-compile
 ```
 
 5. Setup environment variables
