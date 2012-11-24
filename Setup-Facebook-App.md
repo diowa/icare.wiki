@@ -5,6 +5,8 @@
 - Verify your facebook account (if needed)
 - Check the **Website with Facebook Login** entry and add your website url
 
+You should now edit your application's configuration.
+
 # Local Development
 We suggest you to create two applications, one for development and the other one for staging/production.
 
