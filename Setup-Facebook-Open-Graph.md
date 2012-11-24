@@ -1,1 +1,4 @@
-TODO
+- login to https://developers.facebook.com/
+- verify your facebook account if needed
+- check "Website with Facebook Login" and add your website
+- note down app id and app secret
