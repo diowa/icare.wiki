@@ -9,7 +9,7 @@ A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
 
 ## Instructions for a new application
 
-Replace ```appname``` with a name of your choice
+Replace ```appname``` with a name of your choice. Make sure you followed the previous guide [[Setup-Facebook-App]].
  
 1. Setup a new application
 ```
@@ -41,7 +41,7 @@ heroku config:add FACEBOOK_APP_ID=xxx
 heroku config:add FACEBOOK_SECRET=xxx
 ```
 
-6. Setup Google Analytics (if needed)
+6. Setup Google Analytics (optional)
 ```
 heroku config:add GOOGLE_ANALYTICS_ID=UA-XXXXXXXX-X
 ```
