@@ -6,10 +6,11 @@ A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
 
 1. git: http://git-scm.com/
 2. Heroku Toolbelt: https://toolbelt.heroku.com/
+3. Working Facebook Application: [[Setup-Facebook-App]]
 
 ## Instructions for a new application
 
-Replace ```appname``` with a name of your choice. Make sure you followed the previous guide [[Setup-Facebook-App]].
+Replace ```appname``` with a name of your choice.
  
 1. Setup a new application
 ```
