@@ -15,8 +15,13 @@ Conversation.all.each { |c| c.messages.each { |m| m.set(:read_at, m.read); m.uns
 
 ## From 0.5.2 to 0.5.3+
 
-**Please delete all references**
-
 ```ruby
-User.all.each{ |u| u.unset :references }
+User.all.each do |u|
+  u.references.all.each do |r|
+    r.set :incoming, r[:references_incoming] if r[:references_incoming]
+    r.set :outgoing, r[:references_outgoing] if r[:references_outgoing]
+    r.unset :references_incoming
+    r.unset :references_outgoing
+  end
+end
 ```
