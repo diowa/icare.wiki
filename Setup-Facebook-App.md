@@ -8,7 +8,7 @@
 You should now edit your application's configuration.
 
 # Local Development
-We suggest you to create two applications, one for development and the other one for staging/production.
+We suggest you to create two applications, one for development and another one for staging/production.
 
 For the local application, use http://127.0.0.1:3000/ as website entry if you use the standard rails settings.
 
