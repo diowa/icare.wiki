@@ -13,4 +13,4 @@ We suggest you to create two applications, one for development and the other one
 For the local application, use http://127.0.0.1:3000/ as website entry if you use the standard rails settings.
 
 ***
-<sup>1</sup> Note for Italian developers with H3G mobile phones: use credit card verification 'cause you will never receive the activation code via SMS :)
+<sup>1</sup> Note for Italian developers with H3G mobile phones: use the credit card verification process 'cause you will never receive the activation code via SMS :)
