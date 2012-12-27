@@ -11,7 +11,7 @@ Upgrading scripts
 ```ruby
 User.all.each { |u| u.update_attribute :username_or_uid, [u.username, u.uid] }
 User.all.each { |u| u.rename :facebook_data_updated_at, :facebook_data_cached_at }
-User.all.each { |u| u.references.each { |r| r.set(:read_at, r.read); r.unset :read } }
+User.all.each { |u| u.unset :references }
 Conversation.all.each { |c| c.messages.each { |m| m.set(:read_at, m.read); m.unset :read } }
 ```
 
