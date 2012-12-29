@@ -42,9 +42,15 @@ heroku config:add FACEBOOK_APP_ID=xxx
 heroku config:add FACEBOOK_SECRET=xxx
 ```
 
-6. Setup Google Analytics (optional)
+6. Setup Google Analytics, Airbrake and New Relic (optional)
 ```
 heroku config:add GOOGLE_ANALYTICS_ID=UA-XXXXXXXX-X
+
+heroku config:add AIRBRAKE_API_KEY=xxx
+heroku config:add AIRBRAKE_HOST=xxx
+
+heroku config:add NEW_RELIC_LICENSE_KEY=xxx
+heroku config:add NEW_RELIC_APP_NAME=xxx
 ```
 
 7. Push!
