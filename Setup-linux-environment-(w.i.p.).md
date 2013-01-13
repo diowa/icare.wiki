@@ -1,0 +1,153 @@
+Ruby on Rails
+=============
+
+### RVM
+```
+sudo apt-get update
+sudo apt-get install curl
+\curl -L https://get.rvm.io | bash -s stable
+```
+
+Restart terminal
+
+```
+source ~/.rvm/scripts/rvm
+rvm requirements
+```
+
+Install dependencies as ```rvm requirements``` required, in my case:
+```
+sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison subversion pkg-config
+```
+
+[Update gnome terminal](https://rvm.io/integration/gnome-terminal/)
+
+
+### Ruby
+```
+rvm install 1.9.3-p362
+rvm use 1.9.3-p362 --default   
+```
+
+
+### RubyGems
+```
+rvm rubygems current
+```
+
+
+### Rails and Bundler
+```
+gem install rails
+gem install bundler
+```
+
+
+Database
+========
+
+### MongoDB
+```
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
+sudo sh -c "echo deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen >> /etc/apt/sources.list.d/10gen.list"
+sudo apt-get update
+sudo apt-get install mongodb-10gen
+```
+
+
+Background processing
+=====================
+
+### Redis
+```
+sudo sh -c "echo \"deb http://packages.dotdeb.org squeeze all\ndeb-src http://packages.dotdeb.org squeeze all\" >> /etc/apt/sources.list.d/dotdeb.org.list"
+wget -q -O - http://www.dotdeb.org/dotdeb.gpg | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install redis-server
+```
+
+
+Git and Github
+==============
+
+```
+sudo apt-get install git
+git config --global user.name "Your Name Here"
+git config --global user.email "your_email@youremail.com"
+git config --global credential.helper cache
+git config --global core.editor vi
+```
+Then [Set up your SSH Keys](https://help.github.com/articles/generating-ssh-keys)
+
+
+Local development
+=================
+
+### Clone the repository
+```
+git clone git@github.com:diowa/icare.git
+git checkout -b develop origin/develop
+git pull
+```
+
+### Install gems
+```
+bundle install
+```
+
+### Configuration
+```
+cp config/settings/local.rb.example config/settings/local.rb
+gedit config/settings/local.rb &
+```
+
+1. Generate a new secret_token with ```rake secret``` and replace ```SECRET_TOKEN```
+2. [Configure a new facebook app for local development](https://github.com/diowa/icare/wiki/Setup-Facebook-App) and replace ```NAMESPACE```, ```FACEBOOK_APP_ID``` and ```FACEBOOK_SECRET```.
+
+
+### Create Indexes
+```
+RAILS_ENV=test rake db:mongoid:create_indexes
+rake db:mongoid:create_indexes
+```
+
+Run icare
+=========
+At this point, you should be able to properly run icare, but before:
+1. Ensure your mongodb server is up and running
+2. Start Redis server: ```redis-server```
+3. Start a worker process: ```bundle exec rake resque:work QUEUE=*```
+
+Now you can run the application with the default ```rails s``` command
+
+Optional Steps
+==============
+
+### Heroku Toolbelt
+```
+wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh
+heroku login
+```
+
+1. Login with your credentials
+2. Follow [Instructions for an existing application](https://github.com/diowa/icare/wiki/Deploy-on-Heroku)
+
+
+### gitflow
+```
+apt-get install git-flow
+```
+
+Run ```git flow init``` with default settings in the repository folder
+
+
+- - -
+
+### References
+* https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm
+* http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
+* http://vvv.tobiassjosten.net/linux/installing-redis-on-ubuntu-with-apt/
+* https://help.github.com/articles/set-up-git
+* https://help.github.com/articles/generating-ssh-keys
+* https://toolbelt.heroku.com/debian
+* https://github.com/nvie/gitflow/wiki/Linux
