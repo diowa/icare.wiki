@@ -91,6 +91,7 @@ git pull
 ```
 
 ### Install gems
+Switch to ```icare``` folder and run
 ```
 bundle install
 ```
