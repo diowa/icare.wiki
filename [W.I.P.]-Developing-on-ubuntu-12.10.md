@@ -114,6 +114,7 @@ rake db:mongoid:create_indexes
 Run icare
 =========
 At this point, you should be able to properly run icare, but before:
+
 1. Ensure your mongodb server is up and running
 2. Start Redis server: ```redis-server```
 3. Start a worker process: ```bundle exec rake resque:work QUEUE=*```
