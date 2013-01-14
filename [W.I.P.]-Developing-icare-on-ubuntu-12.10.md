@@ -1,6 +1,8 @@
 Ruby on Rails
 =============
 
+**NOTE**: This wiki is about setting up a new development environment. If you have suggestions or just find mistakes/typos feel free to edit this wiki
+
 ### RVM
 ```
 sudo apt-get update
