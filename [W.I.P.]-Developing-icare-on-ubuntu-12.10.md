@@ -145,6 +145,11 @@ apt-get install git-flow
 Run ```git flow init``` with default settings in the repository folder
 
 
+# RailsPanel
+```
+https://chrome.google.com/webstore/detail/railspanel/gjpfobpafnhjhbajcjgccbbdofdckggg
+```
+
 - - -
 
 ### References
