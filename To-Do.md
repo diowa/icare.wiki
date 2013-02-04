@@ -2,8 +2,9 @@
 * <s>Conversations</s>, notifications and references
 * Server side route generation (not sure about that)
 * <s>Background facebook profile caching</s>
-* Specs and Features
-* License file
+* <s>Specs and Features</s>
+* Javascript Integration Testing
+* <s>License file</s>
 * Timezone management
 
 ### Average Priority
