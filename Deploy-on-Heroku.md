@@ -36,7 +36,7 @@ heroku labs:enable user-env-compile
 5. Setup environment variables
 ```
 heroku config:add APP_BASE_URL=appname.herokuapp.com
-heroku config:add SECRET_TOKEN=xxx
+heroku config:add SECRET_TOKEN="$(bundle exec rake secret)"
 heroku config:add FACEBOOK_NAMESPACE=xxx
 heroku config:add FACEBOOK_APP_ID=xxx
 heroku config:add FACEBOOK_SECRET=xxx
