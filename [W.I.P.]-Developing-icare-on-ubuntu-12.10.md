@@ -88,6 +88,7 @@ Local development
 ### Clone the repository
 ```
 git clone git@github.com:diowa/icare.git
+cd icare
 git checkout -b develop origin/develop
 git pull
 ```
