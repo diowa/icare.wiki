@@ -27,14 +27,15 @@ sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl 
 
 ### Ruby
 ```
-rvm install 1.9.3-p362
-rvm use 1.9.3-p362 --default   
+rvm install 1.9.3-p392
+rvm use 1.9.3-p392 --default   
 ```
 
 
 ### RubyGems
 ```
 rvm rubygems current
+
 ```
 
 
@@ -96,6 +97,8 @@ git pull
 ### Install gems
 Switch to ```icare``` folder and run
 ```
+rvm use 1.9.3-p392@icaregemset --create
+rvm use 1.9.3-p392@icaregemset
 bundle install
 ```
 
