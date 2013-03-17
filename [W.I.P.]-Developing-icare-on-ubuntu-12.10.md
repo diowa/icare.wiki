@@ -7,8 +7,10 @@ Ruby on Rails
 ```
 sudo apt-get update
 sudo apt-get install curl
-\curl -L https://get.rvm.io | bash -s stable
+curl -L https://get.rvm.io | bash -s stable
 ```
+
+Or update it with ```rvm get stable```
 
 Restart terminal
 
@@ -27,8 +29,8 @@ sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl 
 
 ### Ruby
 ```
-rvm install 1.9.3-p392
-rvm use 1.9.3-p392 --default   
+rvm install 2.0.0-p0 --verify-downloads 1
+rvm use 2.0.0-p0 --default
 ```
 
 
@@ -97,8 +99,8 @@ git pull
 ### Install gems
 Switch to ```icare``` folder and run
 ```
-rvm use 1.9.3-p392@icaregemset --create
-rvm use 1.9.3-p392@icaregemset
+rvm use 2.0.0-p0@icare --create
+rvm use 2.0.0-p0@icare
 bundle install
 ```
 
@@ -107,6 +109,8 @@ bundle install
 cp config/settings/local.rb.example config/settings/local.rb
 gedit config/settings/local.rb &
 ```
+
+Replace ```gedit``` with your editor
 
 1. Generate a new secret_token with ```rake secret``` and replace ```SECRET_TOKEN```
 2. [Configure a new facebook app for local development](https://github.com/diowa/icare/wiki/Setup-Facebook-App) and replace ```NAMESPACE```, ```FACEBOOK_APP_ID``` and ```FACEBOOK_SECRET```.
