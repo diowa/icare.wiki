@@ -7,6 +7,12 @@ Welcome to the icare wiki!
 Upgrading scripts
 =================
 
+## From 0.7.14 to 0.7.15+
+```ruby
+Itinerary.all.each {|i| i.update_attributes(start_address: i[:title].split("-").first.strip, end_address: i[:title].split("-").last.strip); i.unset :title}
+```
+
+
 ## From 0.6.3 to 0.6.4+
 ```ruby
 User.all.each { |u| u.update_attribute :username_or_uid, [u.username, u.uid] }
