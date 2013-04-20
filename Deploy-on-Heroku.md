@@ -4,9 +4,10 @@ A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
 
 ## Prerequisites
 
-1. git: http://git-scm.com/
-2. Heroku Toolbelt: https://toolbelt.heroku.com/
-3. A working Facebook Application: [[Setup-Facebook-App]]
+1. *nix based OS (we don't support windows in any way)
+2. git: http://git-scm.com/
+3. Heroku Toolbelt: https://toolbelt.heroku.com/
+4. A working Facebook Application: [[Setup-Facebook-App]]
 
 ## Instructions for a new application
 
