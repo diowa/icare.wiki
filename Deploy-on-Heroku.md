@@ -25,7 +25,7 @@ git config push.default tracking
 
 3. Add add-ons
 ```
-heroku addons:add mongolab:starter
+heroku addons:add mongolab:sandbox
 heroku addons:add redistogo:nano
 ```
 
@@ -67,7 +67,7 @@ heroku run rake db:mongoid:create_indexes db:seed
 
 9. Set up to track remote branch production/master from master. In this way you can simply launch ```git push``` from master branch instead of ```git push production master``` to deploy on heroku
 ```
-git branch --set-upstream master production/master
+git branch master --set-upstream-to production/master
 ```
 
 ## Instructions for an existing application
@@ -85,7 +85,7 @@ git config push.default tracking
 
 3. After pushing for the first time to production master, set up to track remote branch production/master from master
 ```
-git branch --set-upstream master production/master
+git branch master --set-upstream-to production/master
 ```
 
 ## Notes
