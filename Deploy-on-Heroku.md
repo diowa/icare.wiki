@@ -1,5 +1,3 @@
-# Deploy on Heroku
-
 A fast guide on how to deploy icare on [heroku](http://www.heroku.com) 
 
 ## Prerequisites
