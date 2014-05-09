@@ -12,79 +12,80 @@ A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
 Replace ```appname``` with a name of your choice.
  
 1. Setup a new application
-```
-heroku create appname --remote production
-```
+  ```
+  heroku create appname --remote production
+  ```
 
 2. Enable branch tracking
-```
-git config push.default tracking
-```
+  ```
+  git config push.default tracking
+  ```
 
 3. Add add-ons
-```
-heroku addons:add mongolab:sandbox
-heroku addons:add redistogo:nano
-```
+  ```
+  heroku addons:add mongolab:sandbox
+  heroku addons:add redistogo:nano
+  ```
 
 4. Add plugins
-```
-heroku labs:enable user-env-compile
-```
+  ```
+  heroku labs:enable user-env-compile
+  ```
 
 5. Setup environment variables
-```
-heroku config:add APP_BASE_URL=appname.herokuapp.com
-heroku config:add SECRET_TOKEN="$(bundle exec rake secret)"
-heroku config:add FACEBOOK_NAMESPACE=xxx
-heroku config:add FACEBOOK_APP_ID=xxx
-heroku config:add FACEBOOK_SECRET=xxx
-```
+  ```
+  heroku config:add APP_BASE_URL=appname.herokuapp.com
+  heroku config:add SECRET_TOKEN="$(bundle exec rake secret)"
+  heroku config:add DEVISE_SECRET_KEY="$(bundle exec rake secret)"
+  heroku config:add FACEBOOK_NAMESPACE=xxx
+  heroku config:add FACEBOOK_APP_ID=xxx
+  heroku config:add FACEBOOK_SECRET=xxx
+  ```
 
 6. Setup Google Analytics, Airbrake and New Relic (optional)
-```
-heroku config:add GOOGLE_ANALYTICS_ID=UA-XXXXXXXX-X
-
-heroku config:add AIRBRAKE_API_KEY=xxx
-heroku config:add AIRBRAKE_HOST=xxx
-
-heroku config:add NEW_RELIC_LICENSE_KEY=xxx
-heroku config:add NEW_RELIC_APP_NAME=xxx
-```
+  ```
+  heroku config:add GOOGLE_ANALYTICS_ID=UA-XXXXXXXX-X
+  
+  heroku config:add AIRBRAKE_API_KEY=xxx
+  heroku config:add AIRBRAKE_HOST=xxx
+  
+  heroku config:add NEW_RELIC_LICENSE_KEY=xxx
+  heroku config:add NEW_RELIC_APP_NAME=xxx
+  ```
 
 7. Push!
-```
-git checkout master
-git push production master
-```
+  ```
+  git checkout master
+  git push production master
+  ```
 
 8. Create db indexes and populate db with some default objects
-```
-heroku run rake db:mongoid:create_indexes db:seed
-```
+  ```
+  heroku run rake db:mongoid:create_indexes db:seed
+  ```
 
-9. Set up to track remote branch production/master from master. In this way you can simply launch ```git push``` from master branch instead of ```git push production master``` to deploy on heroku
-```
-git branch master --set-upstream-to production/master
-```
+9. Set up to track remote branch production/master from master. In this way you can simply launch `git push` from master branch instead of `git push production master` to deploy on heroku
+  ```
+  git branch master --set-upstream-to production/master
+  ```
 
 ## Instructions for an existing application
 Replace ```appname``` with the name of the existing application. We suppose you already have forked this repository.
 
 1. Add the heroku remote
-```
-heroku git:remote -a appname -r production
-```
+  ```
+  heroku git:remote -a appname -r production
+  ```
 
 2. Enable branch tracking
-```
-git config push.default tracking
-```
+  ```
+  git config push.default tracking
+  ```
 
 3. After pushing for the first time to production master, set up to track remote branch production/master from master
-```
-git branch master --set-upstream-to production/master
-```
+  ```
+  git branch master --set-upstream-to production/master
+  ```
 
 ## Notes
 On free Heroku hosting, the "Share on Facebook Timeline" will use a background worker inside the web dyno, by using [defunkt/unicorn](/defunkt/unicorn) and [the following instructions from Diaspora](https://github.com/diaspora/diaspora/wiki/Installing-on-heroku)
