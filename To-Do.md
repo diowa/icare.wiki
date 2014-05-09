@@ -5,7 +5,7 @@
 * <s>Specs and Features</s>
 * Javascript Integration Testing
 * <s>License file</s>
-* Timezone management
+* Timezone and currency management
 
 ### Average Priority
 * Background query processing
