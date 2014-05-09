@@ -23,8 +23,10 @@ Replace ```appname``` with a name of your choice.
 
 3. Add add-ons
   ```
-  heroku addons:add mongolab:sandbox
-  heroku addons:add redistogo:nano
+  heroku addons:add mongolab:sandbox # Database
+  heroku addons:add redistogo:nano # Background jobs
+  heroku addons:add newrelic:stark # App monitoring
+  heroku addons:add papertrail # Log monitoring
   ```
 
 4. Add plugins (deprecated)
