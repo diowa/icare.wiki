@@ -27,7 +27,7 @@ Replace ```appname``` with a name of your choice.
   heroku addons:add redistogo:nano
   ```
 
-4. Add plugins
+4. Add plugins (deprecated)
   ```
   heroku labs:enable user-env-compile
   ```
