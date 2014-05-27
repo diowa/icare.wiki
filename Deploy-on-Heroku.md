@@ -29,12 +29,7 @@ Replace ```appname``` with a name of your choice.
   heroku addons:add papertrail # Log monitoring
   ```
 
-4. Add plugins (deprecated)
-  ```
-  heroku labs:enable user-env-compile
-  ```
-
-5. Setup environment variables
+4. Setup environment variables
   ```
   heroku config:add APP_BASE_URL=appname.herokuapp.com
   heroku config:add SECRET_TOKEN="$(bundle exec rake secret)"
@@ -44,7 +39,7 @@ Replace ```appname``` with a name of your choice.
   heroku config:add FACEBOOK_SECRET=xxx
   ```
 
-6. Setup Google Analytics, Airbrake and New Relic (optional)
+5. Setup Google Analytics, Airbrake and New Relic (optional)
   ```
   heroku config:add GOOGLE_ANALYTICS_ID=UA-XXXXXXXX-X
   
@@ -55,18 +50,18 @@ Replace ```appname``` with a name of your choice.
   heroku config:add NEW_RELIC_APP_NAME=xxx
   ```
 
-7. Push!
+6. Push!
   ```
   git checkout master
   git push production master
   ```
 
-8. Create db indexes and populate db with some default objects
+7. Create db indexes and populate db with some default objects
   ```
   heroku run rake db:mongoid:create_indexes db:seed
   ```
 
-9. Set up to track remote branch production/master from master. In this way you can simply launch `git push` from master branch instead of `git push production master` to deploy on heroku
+8. Set up to track remote branch production/master from master. In this way you can simply launch `git push` from master branch instead of `git push production master` to deploy on heroku
   ```
   git branch master --set-upstream-to production/master
   ```
