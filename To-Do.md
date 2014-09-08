@@ -1,5 +1,5 @@
 ### Top Priority (feature complete minimum requirements)
-[ ] <s>Conversations</s>, notifications and references
+- [ ] <s>Conversations</s>, notifications and references
 * Server side route generation (not sure about that, this limits server to 2500 itineraries per day)
 * <s>Background facebook profile caching</s>
 * <s>Specs and Features</s>
