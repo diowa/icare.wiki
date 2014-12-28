@@ -31,12 +31,11 @@ Replace ```appname``` with a name of your choice.
 
 4. Setup environment variables
   ```
-  heroku config:add APP_BASE_URL=appname.herokuapp.com
-  heroku config:add SECRET_TOKEN="$(bundle exec rake secret)"
-  heroku config:add DEVISE_SECRET_KEY="$(bundle exec rake secret)"
-  heroku config:add FACEBOOK_NAMESPACE=xxx
-  heroku config:add FACEBOOK_APP_ID=xxx
-  heroku config:add FACEBOOK_SECRET=xxx
+  heroku config:add APP_BASE_URL=CHANGEME_WITH_YOUR_APPNAME.herokuapp.com
+  heroku config:add FACEBOOK_NAMESPACE=CHANGEME_WITH_YOUR_FACEBOOK_NAMESPACE
+  heroku config:add FACEBOOK_APP_ID=CHANGEME_WITH_YOUR_FACEBOOK_APP_ID
+  heroku config:add FACEBOOK_SECRET=CHANGEME_WITH_YOUR_FACEBOOK_SECRET
+  heroku config:add SECRET_KEY_BASE="$(bundle exec rake secret)" DEVISE_SECRET_KEY="$(bundle exec rake secret)" DEVISE_PEPPER="$(bundle exec rake secret)"
   ```
 
 5. Setup Google Analytics, Airbrake and New Relic (optional)
