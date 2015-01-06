@@ -1,13 +1,19 @@
 A fast guide on how to deploy icare on [heroku](http://www.heroku.com) 
 
-## Prerequisites
+## The Easy Way™
+
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/diowa/icare)
+
+## The Hard Way™
+
+### Prerequisites
 
 1. *nix based OS (we don't support Microsoft Windows in any way)
 2. git: http://git-scm.com/
 3. Heroku Toolbelt: https://toolbelt.heroku.com/
 4. A working Facebook Application: [[Setup-Facebook-App]]
 
-## Instructions for a new application
+### Instructions for a new application
 
 Replace ```appname``` with a name of your choice.
  
@@ -65,7 +71,7 @@ Replace ```appname``` with a name of your choice.
   git branch master --set-upstream-to production/master
   ```
 
-## Instructions for an existing application
+### Instructions for an existing application
 Replace ```appname``` with the name of the existing application. We suppose you already have forked this repository.
 
 1. Add the heroku remote
@@ -83,9 +89,9 @@ Replace ```appname``` with the name of the existing application. We suppose you 
   git branch master --set-upstream-to production/master
   ```
 
-## Notes
+### Notes
 On free Heroku hosting, the "Share on Facebook Timeline" will use a background worker inside the web dyno, by using [defunkt/unicorn](/defunkt/unicorn) and [the following instructions from Diaspora](https://github.com/diaspora/diaspora/wiki/Installing-on-heroku)
 
 
-## References
+### References
 https://devcenter.heroku.com/articles/multiple-environments
