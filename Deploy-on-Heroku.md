@@ -4,6 +4,8 @@ A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/diowa/icare)
 
+*Note: you will probably still edit your configuration to adapt icare to your needs*
+
 ## The Hard Way™
 
 ### Prerequisites
