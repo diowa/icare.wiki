@@ -63,6 +63,11 @@ sudo apt-get update
 sudo apt-get install mongodb-10gen
 ```
 
+By default mongodb will accept every connection.
+
+If you are developing on a public server, be sure to accept connections only from localhost
+by adding ```bind_ip = 127.0.0.1``` to ```/etc/mongodb.conf```
+
 
 Background processing
 =====================
