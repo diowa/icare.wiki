@@ -29,8 +29,8 @@ sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl 
 
 ### Ruby
 ```
-rvm install 2.0.0-p0 --verify-downloads 1
-rvm use 2.0.0-p0 --default
+rvm install 2.3.0 --verify-downloads 1
+rvm use 2.3.0 --default
 ```
 
 
@@ -46,6 +46,8 @@ rvm rubygems current
 gem install rails
 gem install bundler
 ```
+
+To complete correctly the installation of ```rails```, be sure that you have ```libgmp-dev``` installed.
 
 
 Database
