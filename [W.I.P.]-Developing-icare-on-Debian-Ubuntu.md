@@ -1,7 +1,9 @@
 Ruby on Rails
 =============
 
-**NOTE**: This wiki is about setting up a new development environment. If you have suggestions or just find mistakes/typos feel free to edit this wiki
+**NOTE**: This wiki is about setting up a new development environment. If you have suggestions or just find mistakes/typos feel free to edit this wiki.
+
+This guide has been tested on Ubuntu 14.04 (Trusty).
 
 ### RVM
 ```
@@ -101,8 +103,8 @@ git pull
 ### Install gems
 Switch to ```icare``` folder and run
 ```
-rvm use 2.0.0-p0@icare --create
-rvm use 2.0.0-p0@icare
+rvm use 2.3.0@icare --create
+rvm use 2.3.0@icare
 bundle install
 ```
 
