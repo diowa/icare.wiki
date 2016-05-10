@@ -11,7 +11,7 @@ A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
 ### Prerequisites
 
 1. *nix based OS (we don't support Microsoft Windows in any way)
-2. git: http://git-scm.com/
+2. git: https://git-scm.com/
 3. Heroku Toolbelt: https://toolbelt.heroku.com/
 4. A working Facebook Application: [[Setup-Facebook-App]]
 
@@ -94,4 +94,4 @@ On free Heroku hosting, the "Share on Facebook Timeline" will use a background w
 
 
 ### References
-https://devcenter.heroku.com/articles/multiple-environments
+* [Managing Multiple Environments for an App]https://devcenter.heroku.com/articles/multiple-environments
