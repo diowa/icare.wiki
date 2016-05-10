@@ -94,4 +94,4 @@ On free Heroku hosting, the "Share on Facebook Timeline" will use a background w
 
 
 ### References
-* [Managing Multiple Environments for an App]https://devcenter.heroku.com/articles/multiple-environments
+* [Managing Multiple Environments for an App](https://devcenter.heroku.com/articles/multiple-environments)
