@@ -31,10 +31,10 @@ Replace ```appname``` with a name of your choice.
 
 3. Add add-ons
   ```
-  heroku addons:add mongolab:sandbox # Database
-  heroku addons:add redistogo:nano # Background jobs
-  heroku addons:add newrelic:stark # App monitoring
-  heroku addons:add papertrail # Log monitoring
+  heroku addons:create mongolab:sandbox # Database
+  heroku addons:create redistogo:nano # Background jobs
+  heroku addons:create newrelic # App monitoring
+  heroku addons:create papertrail # Log monitoring
   ```
 
 4. Setup environment variables
@@ -43,7 +43,8 @@ Replace ```appname``` with a name of your choice.
   heroku config:add FACEBOOK_NAMESPACE=CHANGEME_WITH_YOUR_FACEBOOK_NAMESPACE
   heroku config:add FACEBOOK_APP_ID=CHANGEME_WITH_YOUR_FACEBOOK_APP_ID
   heroku config:add FACEBOOK_SECRET=CHANGEME_WITH_YOUR_FACEBOOK_SECRET
-  heroku config:add SECRET_KEY_BASE="$(bundle exec rake secret)" DEVISE_SECRET_KEY="$(bundle exec rake secret)" DEVISE_PEPPER="$(bundle exec rake secret)"
+  heroku config:add RUBY_GC_HEAP_OLDOBJECT_LIMIT_FACTOR=1.3
+  heroku config:add DEVISE_SECRET_KEY="$(bundle exec rake secret)" DEVISE_PEPPER="$(bundle exec rake secret)"
   ```
 
 5. Setup Google Analytics, Airbrake and New Relic (optional)
@@ -52,9 +53,6 @@ Replace ```appname``` with a name of your choice.
   
   heroku config:add AIRBRAKE_API_KEY=xxx
   heroku config:add AIRBRAKE_HOST=xxx
-  
-  heroku config:add NEW_RELIC_LICENSE_KEY=xxx
-  heroku config:add NEW_RELIC_APP_NAME=xxx
   ```
 
 6. Push!
