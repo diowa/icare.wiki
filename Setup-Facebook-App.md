@@ -5,11 +5,13 @@ You need a verified Facebook account<sup>1</sup>
 - Click on **My Apps** -> **Add a New App**
 - Select **Website**
 - Insert your app's name (eg: `My Icare`) and click on **Create New Facebook App ID**
-- Pick up a Category and click on **Create App ID**
+- Fill in **Contact Email** with a valid email address
+- Pick up a Category (maybe *Business* or *Travel*) and click on **Create App ID**
 - Click on **Skip Quick Start**
 - Click on **Settings** on the left sidebar
-- Set a *Namespace* (eg: `myicare`)
+- Set a **Namespace** (eg: `myicare`)
 - Fill in **App Domains** with your Application domain (eg: `myicare.herokuapp.com`)
+- Click on **Add Platform** and select **Website**
 - Fill in **Site URL** with your Application url (eg: `http://myicare.herokuapp.com`)
 - Save changes, we are done!
 
