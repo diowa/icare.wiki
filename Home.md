@@ -7,6 +7,12 @@ Welcome to the icare wiki!
 Upgrading scripts
 =================
 
+## From 0.50.2- To 0.50.3+
+```ruby
+User.where(time_zone: '').update_all time_zone: 'UTC'
+```
+
+
 ## From 0.7.14 to 0.7.15+
 ```ruby
 Itinerary.all.each {|i| i.update_attributes(start_address: i[:title].split("-").first.strip, end_address: i[:title].split("-").last.strip); i.unset :title}
