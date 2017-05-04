@@ -14,6 +14,7 @@ A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
 2. git: https://git-scm.com/
 3. Heroku Toolbelt: https://toolbelt.heroku.com/
 4. A working Facebook Application: [[Setup-Facebook-App]]
+5. A valid [Google Maps JavaScript API key](https://developers.google.com/maps/documentation/javascript/get-api-key)
 
 ### Instructions for a new application
 
@@ -40,6 +41,7 @@ Replace ```appname``` with a name of your choice.
 4. Setup environment variables
   ```
   heroku config:add APP_BASE_URL=CHANGEME_WITH_YOUR_APPNAME.herokuapp.com
+  heroku config:add GOOGLE_MAPS_API_KEY=CHANGEME_WITH_YOUR_GOOGLE_MAPS_API_KEY
   heroku config:add FACEBOOK_NAMESPACE=CHANGEME_WITH_YOUR_FACEBOOK_NAMESPACE
   heroku config:add FACEBOOK_APP_ID=CHANGEME_WITH_YOUR_FACEBOOK_APP_ID
   heroku config:add FACEBOOK_SECRET=CHANGEME_WITH_YOUR_FACEBOOK_SECRET
