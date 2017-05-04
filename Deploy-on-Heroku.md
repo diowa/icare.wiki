@@ -14,7 +14,7 @@ A fast guide on how to deploy icare on [heroku](http://www.heroku.com)
 2. git: https://git-scm.com/
 3. Heroku Toolbelt: https://toolbelt.heroku.com/
 4. A working Facebook Application: [[Setup-Facebook-App]]
-5. A valid [Google Maps JavaScript API key](https://developers.google.com/maps/documentation/javascript/get-api-key)
+5. A valid [Google Maps JavaScript API key](https://github.com/diowa/icare/wiki/Get-a-Google-Maps-API-key)
 
 ### Instructions for a new application
 
