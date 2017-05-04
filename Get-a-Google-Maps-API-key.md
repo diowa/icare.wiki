@@ -4,7 +4,7 @@ Please make sure you improve your app's security, restricting the key's usage in
 
 ### Heroku
 
-If you already deployed your application to Heroku, you need to configure the environment variable:
+If you already deployed your application to Heroku, you need to upgrade to icare >= 0.53.0 and configure the `GOOGLE_MAPS_API_KEY` environment variable:
 
 ```
 heroku config:add GOOGLE_MAPS_API_KEY=CHANGEME_WITH_YOUR_GOOGLE_MAPS_API_KEY
