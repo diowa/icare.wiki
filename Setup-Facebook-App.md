@@ -3,17 +3,14 @@ You need a verified Facebook account<sup>1</sup>
 ## Configure a new Facebook application
 - Login to https://developers.facebook.com/
 - Click on **My Apps** -> **Add a New App**
-- Select **Website**
-- Insert your app's name (eg: `My Icare`) and click on **Create New Facebook App ID**
-- Fill in **Contact Email** with a valid email address
-- Pick up a Category (maybe *Business* or *Travel*) and click on **Create App ID**
-- Click on **Skip Quick Start**
+- Fill in **Display Name** with your app's name (eg: `My Icare`) and click on **Create App ID**
 - Click on **Settings** on the left sidebar
 - Set a **Namespace** (eg: `myicare`)
-- Fill in **App Domains** with your Application domain (eg: `myicare.herokuapp.com`)
-- Click on **Add Platform** and select **Website**
-- Fill in **Site URL** with your Application url (eg: `http://myicare.herokuapp.com`)
-- Save changes, we are done!
+- Fill in **App Domains** with your application's domain (eg: `myicare.herokuapp.com`)
+- Click on **Add Platform**
+- Click on **Website**
+- Fill in **Site URL** with your application's URL (eg: `https://myicare.herokuapp.com`) and press **Save changes**
+- Click on **Save Changes**, we are done!
 
 ## Local Development
 We suggest you to create two applications, one for development and another one for staging/production.
