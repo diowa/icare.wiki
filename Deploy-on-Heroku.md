@@ -1,4 +1,4 @@
-A fast guide on how to deploy icare on [heroku](http://www.heroku.com) 
+A fast guide on how to deploy icare on [Heroku](http://www.heroku.com) 
 
 ## The Easy Way™
 
@@ -68,7 +68,7 @@ Replace ```appname``` with a name of your choice.
   heroku run rake db:mongoid:create_indexes db:seed
   ```
 
-8. Set up to track remote branch production/master from master. In this way you can simply launch `git push` from master branch instead of `git push production master` to deploy on heroku
+8. Set up to track remote branch production/master from master. In this way you can simply launch `git push` from master branch instead of `git push production master` to deploy on Heroku
   ```
   git branch master --set-upstream-to production/master
   ```
@@ -76,7 +76,7 @@ Replace ```appname``` with a name of your choice.
 ### Instructions for an existing application
 Replace ```appname``` with the name of the existing application. We suppose you already have forked this repository.
 
-1. Add the heroku remote
+1. Add the `heroku` remote
   ```
   heroku git:remote -a appname -r production
   ```
