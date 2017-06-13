@@ -1,21 +1,26 @@
-You need a verified Facebook account<sup>1</sup>
+## Prerequisites
 
-## Configure a new Facebook application
-- Login to https://developers.facebook.com/
-- Click on **My Apps** -> **Add a New App**
-- Fill in **Display Name** with your app's name (eg: `My Icare`) and click on **Create App ID**
-- Click on **Settings** on the left sidebar
-- Set a **Namespace** (eg: `myicare`)
-- Fill in **App Domains** with your application's domain (eg: `myicare.herokuapp.com`)
-- Click on **Add Platform**
-- Click on **Website**
-- Fill in **Site URL** with your application's URL (eg: `https://myicare.herokuapp.com`) and press **Save changes**
-- Click on **Save Changes**, we are done!
+You need a verified Facebook account.
+
+
+## Create a new Facebook application
+
+1. Login to https://developers.facebook.com/
+2. Click on **My Apps** -> **Add a New App**
+3. Fill in **Display Name** with your app's name (eg: `My Icare`) and click on **Create App ID**
+4. Click on **Settings** on the left sidebar
+5. Set a **Namespace** (eg: `myicare`)
+6. Fill in **App Domains** with your application's domain (eg: `myicare.herokuapp.com`)
+7. Click on **Add Platform**
+8. Click on **Website**
+9. Fill in **Site URL** with your application's URL (eg: `https://myicare.herokuapp.com`) and press **Save changes**
+10. Click on **Save Changes**, we are done!
+
 
 ## Local Development
-We suggest you to create two applications, one for development and another one for staging/production.
 
-For the local application, use `http://lvh.me:3000/` as website entry. Rails 4.2.0+ will not respond to with its default settings, so you should run the server with `rails s -b 127.0.0.1`. Note that **lvh.me** is a free online service that redirects all requests (including subdomains) to localhost
+We suggest you to create another applications for the development environment.
 
-***
-<sup>1</sup> Note for Italian developers with H3G mobile phones: use the credit card verification process 'cause you will never receive the activation code via SMS :)
+Fill in App Domains with `lvh.me` and Site URL with `http://lvh.me:3000/`. If you are not able to connect to `http://lvh.me:3000/`, try to start your application via `rails s -b 0.0.0.0`.
+
+Note that **lvh.me** is a free online service that redirects all requests (including subdomains) to localhost
