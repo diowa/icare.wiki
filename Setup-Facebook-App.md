@@ -19,7 +19,7 @@ You need a verified Facebook account.
 
 ## Local Development
 
-We suggest you to create another applications for the development environment.
+We suggest you to create a separate application for the development environment.
 
 Fill in App Domains with `lvh.me` and Site URL with `http://lvh.me:3000/`. If you are not able to connect to `http://lvh.me:3000/`, try to start your application via `rails s -b 0.0.0.0`.
 
