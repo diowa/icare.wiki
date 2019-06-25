@@ -1,7 +1,7 @@
 ### Top Priority (feature complete minimum requirements)
 - [x] Conversations
 - [ ] Notifications
-- [ ] References
+- [x] References
 - [ ] Server side route generation (not sure about that, this limits server to 2500 itineraries per day)
 - [x] Background facebook profile caching
 - [x] Specs and Feature Tests
