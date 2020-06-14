@@ -8,9 +8,9 @@
 - [x] Javascript Integration Testing
 - [x] License file
 - [ ] Timezone and currency management
+- [ ] Background query processing (with option to run on free Heroku Tier)
 
 ### Average Priority
-- [ ] Background query processing
 - [ ] Privacy policy
 - [ ] Terms of use
 - [ ] Recurrent itineraries
