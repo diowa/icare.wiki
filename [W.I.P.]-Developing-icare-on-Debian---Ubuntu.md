@@ -3,32 +3,31 @@ Ruby on Rails
 
 **NOTE**: This wiki is about setting up a new development environment. If you have suggestions or just find mistakes/typos feel free to edit this wiki.
 
-This guide has been tested on Ubuntu 14.04 (Trusty).
+This guide has been tested on Ubuntu 20.04 (Focal Fossa).
 
 ### RVM
 ```
+gpg --keyserver hkp://pool.sks-keyservers.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+sudo apt-get install software-properties-common
+sudo apt-add-repository -y ppa:rael-gc/rvm
 sudo apt-get update
-sudo apt-get install curl
-curl -L https://get.rvm.io | bash -s stable
+sudo apt-get install rvm
+echo 'source "/etc/profile.d/rvm.sh"' >> ~/.bashrc
 ```
 
-Or update it with ```rvm get stable```
+Reboot the system
 
-Restart terminal
+Ref:
+- https://rvm.io/rvm/install
+- https://github.com/rvm/ubuntu_rvm
 
-```
-source ~/.rvm/scripts/rvm
-rvm requirements
-```
+Install requirements with `rvm requirements`
 
-Usually ```rvm requirements``` will install:
+Usually `rvm requirements` will install:
 ```
 sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison subversion pkg-config
 ```
 Note: You need to have ```nodejs``` installed on your system.
-
-[Update gnome terminal](https://rvm.io/integration/gnome-terminal/)
-
 
 ### Ruby
 ```
