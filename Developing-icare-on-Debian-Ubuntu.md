@@ -15,7 +15,7 @@ sudo apt-get install rvm
 echo 'source "/etc/profile.d/rvm.sh"' >> ~/.bashrc
 ```
 
-Reboot the system
+Reboot the system (really)
 
 Ref:
 - https://rvm.io/rvm/install
@@ -23,23 +23,25 @@ Ref:
 
 Install requirements with `rvm requirements`
 
-Usually `rvm requirements` will install:
+### Node.js
+
+Install Node.js
+
 ```
-sudo apt-get install build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison subversion pkg-config
+curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
+sudo apt install nodejs
 ```
-Note: You need to have ```nodejs``` installed on your system.
 
 ### Ruby
 ```
-rvm install 2.3.0 --verify-downloads 1
-rvm use 2.3.0 --default
+rvm install 2.7.1 --verify-downloads 1
+rvm use 2.7.1 --default
 ```
 
 
 ### RubyGems
 ```
 rvm rubygems current
-
 ```
 
 
@@ -55,29 +57,20 @@ To complete correctly the installation of ```rails```, be sure that you have ```
 Database
 ========
 
-### MongoDB
+### Postgres
 ```
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
-sudo sh -c "echo deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen >> /etc/apt/sources.list.d/10gen.list"
-sudo apt-get update
-sudo apt-get install mongodb-10gen
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
+RELEASE=$(lsb_release -cs)
+echo "deb http://apt.postgresql.org/pub/repos/apt/ ${RELEASE}"-pgdg main | sudo tee  /etc/apt/sources.list.d/pgdg.list
+sudo apt -y install postgresql-11
 ```
-
-By default mongodb will accept every connection.
-
-If you are developing on a public server, be sure to accept connections only from localhost
-by adding ```bind_ip = 127.0.0.1``` to ```/etc/mongodb.conf```
-
 
 Background processing
 =====================
 
 ### Redis
 ```
-sudo sh -c "echo \"deb http://packages.dotdeb.org squeeze all\ndeb-src http://packages.dotdeb.org squeeze all\" >> /etc/apt/sources.list.d/dotdeb.org.list"
-wget -q -O - http://www.dotdeb.org/dotdeb.gpg | sudo apt-key add -
-sudo apt-get update
-sudo apt-get install redis-server
+sudo apt install redis-server
 ```
 
 
@@ -85,13 +78,13 @@ Git and Github
 ==============
 
 ```
-sudo apt-get install git
+sudo apt install git
 git config --global user.name "Your Name Here"
 git config --global user.email "your_email@youremail.com"
 git config --global credential.helper cache
 git config --global core.editor vi
 ```
-Then [Set up your SSH Keys](https://help.github.com/articles/generating-ssh-keys)
+Then [Set up your SSH Keys](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
 
 
 Local development
