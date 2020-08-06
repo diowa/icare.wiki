@@ -17,11 +17,13 @@ echo 'source "/etc/profile.d/rvm.sh"' >> ~/.bashrc
 
 Reboot the system (really)
 
+Install requirements with `rvm requirements`
+
+Change terminal settings in Ubuntu to load login shell
+
 Ref:
 - https://rvm.io/rvm/install
 - https://github.com/rvm/ubuntu_rvm
-
-Install requirements with `rvm requirements`
 
 ### Node.js
 
@@ -30,6 +32,16 @@ Install Node.js
 ```
 curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
 sudo apt install nodejs
+```
+
+### Yarn
+
+Install Yarn
+
+```
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+sudo apt update
+sudo apt install yarn
 ```
 
 ### Ruby
