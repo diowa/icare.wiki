@@ -149,7 +149,7 @@ Optional Steps
 
 ### Heroku Toolbelt
 ```
-wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh
+sudo snap install --classic heroku
 heroku login
 ```
 
