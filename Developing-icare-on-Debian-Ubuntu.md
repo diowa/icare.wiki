@@ -120,8 +120,6 @@ git pull
 ### Install gems
 Switch to ```icare``` folder and run
 ```
-rvm use 2.3.0@icare --create
-rvm use 2.3.0@icare
 bundle install
 ```
 
@@ -137,21 +135,14 @@ Replace ```gedit``` with your editor
 2. [Configure a new facebook app for local development](https://github.com/diowa/icare/wiki/Setup-Facebook-App) and replace ```NAMESPACE```, ```FACEBOOK_APP_ID``` and ```FACEBOOK_SECRET```.
 
 
-### Create Indexes
+### Create database
 ```
-RAILS_ENV=test rake db:mongoid:create_indexes
-rake db:mongoid:create_indexes
+rake db:create
 ```
 
 Run icare
 =========
-At this point, you should be able to properly run icare, but before:
-
-1. Ensure your mongodb server is up and running
-2. Start Redis server: ```redis-server```
-3. Start a worker process: ```bundle exec rake resque:work QUEUE=*```
-
-Now you can run the application with the default ```rails s``` command
+At this point, you should be able to properly run icare with `rails s` command
 
 Optional Steps
 ==============
@@ -182,9 +173,7 @@ https://chrome.google.com/webstore/detail/railspanel/gjpfobpafnhjhbajcjgccbbdofd
 - - -
 
 ### References
-* https://www.digitalocean.com/community/articles/how-to-install-ruby-on-rails-on-ubuntu-12-04-lts-precise-pangolin-with-rvm
-* http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
-* http://vvv.tobiassjosten.net/linux/installing-redis-on-ubuntu-with-apt/
+* https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-redis-on-ubuntu-18-04
 * https://help.github.com/articles/set-up-git
 * https://help.github.com/articles/generating-ssh-keys
 * https://toolbelt.heroku.com/debian
