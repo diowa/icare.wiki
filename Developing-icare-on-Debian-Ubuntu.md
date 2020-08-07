@@ -77,6 +77,13 @@ echo "deb http://apt.postgresql.org/pub/repos/apt/ ${RELEASE}"-pgdg main | sudo 
 sudo apt -y install postgresql-11
 ```
 
+### Geospatial extensions (PostGIS + GEOS)
+
+```
+sudo apt install -y postgresql-11-postgis-3
+sudo apt install libgeos-dev -y
+```
+
 Background processing
 =====================
 
