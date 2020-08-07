@@ -159,7 +159,7 @@ heroku login
 
 ### gitflow
 ```
-apt-get install git-flow
+sudo apt install git-flow -y
 ```
 
 Run ```git flow init``` with default settings in the repository folder
