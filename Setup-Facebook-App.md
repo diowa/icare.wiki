@@ -18,7 +18,14 @@ You need a verified Facebook account.
 
 ## Configure Facebook Login OAuth
 
-You will need to add the following Valid OAuth Redirect URIs under Products > Facebook Login > Settings:  
+When you attempt logging into your app for the first time, you will get an error:
+```
+Can't Load URL: The domain of this URL isn't included in the app's domains. To be able to load this URL, add all domains and subdomains of your app to the App Domains field in your app settings.
+```
+
+This will automatically add **Facebook Login** as a product in your Facebook developer console.
+
+You will need to add the following Valid OAuth Redirect URIs under **Products > Facebook Login > Settings**:  
 `https://<app name>.herokuapp.com/users/auth/facebook/callback | https://<app name>.herokuapp.com/`  
 
 For example:  
