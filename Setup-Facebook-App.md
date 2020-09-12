@@ -16,6 +16,12 @@ You need a verified Facebook account.
 9. Fill in **Site URL** with your application's URL (eg: `https://myicare.herokuapp.com`) and press **Save changes**
 10. Click on **Save Changes**, we are done!
 
+## Configure Facebook Login OAuth
+
+You will need to add the following Valid OAuth Redirect URIs under Products > Facebook Login > Settings:
+`https://<app name>.herokuapp.com/users/auth/facebook/callback | https://<app name>.herokuapp.com/`
+For example:
+`https://myicare.herokuapp.com/users/auth/facebook/callback | https://myicare.herokuapp.com/`
 
 ## Local Development
 
