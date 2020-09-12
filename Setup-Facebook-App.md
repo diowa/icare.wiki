@@ -6,12 +6,12 @@ You need a verified Facebook account.
 ## Create a new Facebook application
 
 1. Login to https://developers.facebook.com/
-2. Click on **My Apps** -> **Add a New App**
+2. Click on **My Apps** -> **Add a New App** -> **For Everything Else**
 3. Fill in **Display Name** with your app's name (eg: `My Icare`) and click on **Create App ID**
 4. Click on **Settings** on the left sidebar
 5. Set a **Namespace** (eg: `myicare`)
 6. Fill in **App Domains** with your application's domain (eg: `myicare.herokuapp.com`)
-7. Click on **Add Platform** and choose "Everything Else"
+7. Click on **Add Platform**
 8. Click on **Website**
 9. Fill in **Site URL** with your application's URL (eg: `https://myicare.herokuapp.com`) and press **Save changes**
 10. Click on **Save Changes**, we are done!
