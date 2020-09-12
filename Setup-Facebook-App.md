@@ -11,7 +11,7 @@ You need a verified Facebook account.
 4. Click on **Settings** on the left sidebar
 5. Set a **Namespace** (eg: `myicare`)
 6. Fill in **App Domains** with your application's domain (eg: `myicare.herokuapp.com`)
-7. Click on **Add Platform**
+7. Click on **Add Platform** and choose "Everything Else"
 8. Click on **Website**
 9. Fill in **Site URL** with your application's URL (eg: `https://myicare.herokuapp.com`) and press **Save changes**
 10. Click on **Save Changes**, we are done!
