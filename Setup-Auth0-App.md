@@ -11,7 +11,7 @@ An [Auth0](https://auth0.com/) account
 5. You should already see a "Default Application", click on its name
 6. Fill in **Name** with the name of your choice (e.g., `My Icare`)
 7. Change **Application Type** to "Regular Web Application"
-8. Fill in **Allowed Callback URLs** with your application's callback URL (e.g., `http://myicare.herokuapp.com/users/auth/auth0/callback`)
+8. Fill in **Allowed Callback URLs** with your application's callback URL (e.g., `https://myicare.herokuapp.com/users/auth/auth0/callback`)
 9. Fill in **Allowed Web Origins** with your application's base URL (e.g., `https://myicare.herokuapp.com`)
 10. Click on **Save Changes**, we are done!
 
