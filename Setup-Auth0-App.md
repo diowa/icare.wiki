@@ -15,9 +15,14 @@ An [Auth0](https://auth0.com/) account
 9. Fill in **Allowed Web Origins** with your application's base URL (e.g., `https://myicare.herokuapp.com`)
 10. Click on **Save Changes**, we are done!
 
-### Add Delete User permission
+### Add Name to Sign Up Form
 
-**TODO**. Not sure about this, it is needed by the demo application
+Ref: https://auth0.com/docs/libraries/lock/lock-configuration#text-fields
+
+### Add Delete User permission (optional)
+
+In Demo mode, we delete profiles on Auth0 provider for user privacy. You don't want this in a proper OAuth
+authentication flow, but if you need it, these are the steps to follow:
 
 1. On the left sidebar, choose **Applications -> APIs**
 2. Selecte **Machine to Machine Applications** tab
