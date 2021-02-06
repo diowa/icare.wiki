@@ -91,9 +91,5 @@ Replace ```appname``` with the name of the existing application. We suppose you 
   git branch master --set-upstream-to production/master
   ```
 
-### Notes
-On free Heroku hosting, the "Share on Facebook Timeline" will use a background worker inside the web dyno, by using [defunkt/unicorn](/defunkt/unicorn) and [the following instructions from Diaspora](https://github.com/diaspora/diaspora/wiki/Installing-on-heroku)
-
-
 ### References
 * [Managing Multiple Environments for an App](https://devcenter.heroku.com/articles/multiple-environments)
