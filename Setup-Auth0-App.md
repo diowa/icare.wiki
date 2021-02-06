@@ -42,7 +42,8 @@ authentication flow, but if you need it, these are the steps to follow:
 
 1. Login to https://auth0.com/
 2. On the left sidebar, choose **Applications -> APIs**
-3. Selecte **Machine to Machine Applications** tab
+3. Click on **Auth0 Management API**
+3. Select **Machine to Machine Applications** tab
 4. Change your application name settings to **Authorized**
 5. Enable `delete:users` permission
 
