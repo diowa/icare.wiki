@@ -17,17 +17,34 @@ An [Auth0](https://auth0.com/) account
 
 ### Add Name to Sign Up Form
 
-Ref: https://auth0.com/docs/libraries/lock/lock-configuration#text-fields
+1. Login to https://auth0.com/
+2. On the left sidebar, choose **Branding -> Universal Login**
+3. Select the **Login** tab
+4. Enable "Customize Login Page"
+5. Add the following to the `var lock = ` assignment configuration:
+    ```js
+    defaultADUsernameFromEmailPrefix: false,
+    additionalSignUpFields: [{
+      name: "name",
+      storage: "root",
+      placeholder: "Name"
+    }]
+    ```
+6. Click on **Save Changes**
+
+Ref:
+- https://auth0.com/docs/libraries/lock/lock-configuration#text-fields
 
 ### Add Delete User permission (optional)
 
 In Demo mode, we delete profiles on Auth0 provider for user privacy. You don't want this in a proper OAuth
 authentication flow, but if you need it, these are the steps to follow:
 
-1. On the left sidebar, choose **Applications -> APIs**
-2. Selecte **Machine to Machine Applications** tab
-3. Change your application name settings to **Authorized**
-4. Enable `delete:users` permission
+1. Login to https://auth0.com/
+2. On the left sidebar, choose **Applications -> APIs**
+3. Selecte **Machine to Machine Applications** tab
+4. Change your application name settings to **Authorized**
+5. Enable `delete:users` permission
 
 ## Local Development
 
