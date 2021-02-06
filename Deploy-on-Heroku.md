@@ -42,9 +42,9 @@ Replace ```appname``` with a name of your choice.
   ```
   heroku config:add APP_BASE_URL=CHANGEME_WITH_YOUR_APPNAME.herokuapp.com
   heroku config:add GOOGLE_MAPS_API_KEY=CHANGEME_WITH_YOUR_GOOGLE_MAPS_API_KEY
-  heroku config:add FACEBOOK_NAMESPACE=CHANGEME_WITH_YOUR_FACEBOOK_NAMESPACE
-  heroku config:add FACEBOOK_APP_ID=CHANGEME_WITH_YOUR_FACEBOOK_APP_ID
-  heroku config:add FACEBOOK_SECRET=CHANGEME_WITH_YOUR_FACEBOOK_SECRET
+  heroku config:add AUTH0_DOMAIN=CHANGEME_WITH_YOUR_AUTH0_DOMAIN
+  heroku config:add AUTH0_CLIENT_ID=CHANGEME_WITH_YOUR_AUTH0_CLIENT_ID
+  heroku config:add AUTH0_CLIENT_SECRET=CHANGEME_WITH_YOUR_AUTH0_CLIENT_SECRET
   heroku config:add RUBY_GC_HEAP_OLDOBJECT_LIMIT_FACTOR=1.3
   heroku config:add DEVISE_SECRET_KEY="$(bundle exec rake secret)" DEVISE_PEPPER="$(bundle exec rake secret)"
   ```
