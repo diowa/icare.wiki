@@ -1,3 +1,5 @@
+# DEPRECATED
+
 ## Prerequisites
 
 You need a verified Facebook account.
