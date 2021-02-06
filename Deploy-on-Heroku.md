@@ -13,7 +13,7 @@ A fast guide on how to deploy icare on [Heroku](http://www.heroku.com)
 1. *nix based OS (we don't support Microsoft Windows)
 2. [git](https://git-scm.com/) version control system
 3. [Heroku Toolbelt](https://toolbelt.heroku.com/)
-4. A [working Facebook Application](https://github.com/diowa/icare/wiki/Setup-Facebook-App)
+4. A [working Auth0 Application](https://github.com/diowa/icare/wiki/Setup-Auth0-App)
 5. A valid [Google Maps JavaScript API key](https://github.com/diowa/icare/wiki/Get-a-Google-Maps-API-key)
 
 ### Instructions for a new application
