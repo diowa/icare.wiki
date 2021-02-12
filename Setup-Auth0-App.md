@@ -35,6 +35,15 @@ An [Auth0](https://auth0.com/) account
 Ref:
 - https://auth0.com/docs/libraries/lock/lock-configuration#text-fields
 
+### Remove Google integration
+
+By default Auth0 enables Google integration.
+
+1. Login to https://auth0.com/
+2. On the left sidebar, choose **Connections -> Social**
+3. Click the button with the three dots in the `google-oauth2` entry
+4. Confirm by writing `google-oauth2`
+
 ### Add Delete User permission (optional)
 
 In Demo mode, we delete profiles on Auth0 provider for user privacy. You don't want this in a proper OAuth
