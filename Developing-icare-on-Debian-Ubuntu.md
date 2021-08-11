@@ -46,8 +46,8 @@ sudo apt install yarn
 
 ### Ruby
 ```
-rvm install 2.7.1 --verify-downloads 1
-rvm use 2.7.1 --default
+rvm install 3.0.2 --verify-downloads 1
+rvm use 3.0.2 --default
 ```
 
 
