@@ -3,16 +3,22 @@ Ruby on Rails
 
 **NOTE**: This wiki is about setting up a new development environment. If you have suggestions or just find mistakes/typos feel free to edit this wiki.
 
-This guide has been tested on Ubuntu 20.04 (Focal Fossa).
+This guide has been tested on Ubuntu 22.04 (Jammy Jellyfish).
 
-### RVM
+### Prerequisites
+```
+sudo apt update && sudo apt upgrade -y
+sudo apt install -y gnupg2 libpq-dev software-properties-common git
+```
+
+### RVM and NVM
 ```
 gpg --keyserver keys.openpgp.org --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
-sudo apt-get install software-properties-common
 sudo apt-add-repository -y ppa:rael-gc/rvm
-sudo apt-get update
-sudo apt-get install rvm
+sudo apt update && sudo apt install -y rvm
+sudo usermod -a -G rvm $USER
 echo 'source "/etc/profile.d/rvm.sh"' >> ~/.bashrc
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
 ```
 
 Reboot the system (really)
@@ -24,14 +30,14 @@ Change terminal settings in Ubuntu to load login shell
 Ref:
 - https://rvm.io/rvm/install
 - https://github.com/rvm/ubuntu_rvm
+- https://github.com/nvm-sh/nvm
 
 ### Node.js
 
 Install Node.js
 
 ```
-curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
-sudo apt install nodejs
+nvm install 16
 ```
 
 ### Yarn
@@ -39,15 +45,13 @@ sudo apt install nodejs
 Install Yarn
 
 ```
-curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
-sudo apt update
-sudo apt install yarn
+sudo npm install -g yarn
 ```
 
 ### Ruby
 ```
-rvm install 3.0.2 --verify-downloads 1
-rvm use 3.0.2 --default
+rvm install 3.1.2 --verify-downloads 1
+rvm use 3.1.2 --default
 ```
 
 
@@ -59,8 +63,7 @@ rvm rubygems current
 
 ### Rails and Bundler
 ```
-gem install rails
-gem install bundler
+gem install rails bundler
 ```
 
 To complete correctly the installation of ```rails```, be sure that you have ```libgmp-dev``` installed.
@@ -69,19 +72,9 @@ To complete correctly the installation of ```rails```, be sure that you have ```
 Database
 ========
 
-### Postgres
+### Postgres & Geospatial extensions (PostGIS + GEOS)
 ```
-wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
-RELEASE=$(lsb_release -cs)
-echo "deb http://apt.postgresql.org/pub/repos/apt/ ${RELEASE}"-pgdg main | sudo tee  /etc/apt/sources.list.d/pgdg.list
-sudo apt -y install postgresql-11
-```
-
-### Geospatial extensions (PostGIS + GEOS)
-
-```
-sudo apt install -y postgresql-11-postgis-3
-sudo apt install libgeos-dev -y
+sudo apt install -y postgresql-14 postgresql-14-postgis-3 libgeos-dev
 ```
 
 Background processing
@@ -97,7 +90,6 @@ Git and Github
 ==============
 
 ```
-sudo apt install git
 git config --global user.name "Your Name Here"
 git config --global user.email "your_email@youremail.com"
 git config --global credential.helper cache
@@ -122,6 +114,11 @@ Switch to ```icare``` folder and run
 ```
 bundle install
 ```
+### Install node modules
+```
+yarn install
+```
+
 
 ### Configuration
 ```
@@ -138,6 +135,7 @@ Replace ```gedit``` with your editor
 ### Create database
 ```
 rake db:create
+rake db:migrate
 ```
 
 Run icare
