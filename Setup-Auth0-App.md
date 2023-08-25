@@ -31,11 +31,10 @@ An [Auth0](https://auth0.com/) account
       placeholder: "Name"
     }]
     ```
-  Ref: https://auth0.com/docs/libraries/lock/lock-configuration#additionalsignupfields-array-
 6. Click on **Save Changes**
 
 Ref:
-- https://auth0.com/docs/libraries/lock/lock-configuration#text-fields
+- https://auth0.com/docs/libraries/lock/lock-configuration#additionalsignupfields-array-
 
 ### Remove Google integration
 
