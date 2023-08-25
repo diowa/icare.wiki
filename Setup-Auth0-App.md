@@ -7,8 +7,8 @@ An [Auth0](https://auth0.com/) account
 1. Login to https://auth0.com/
 2. Click on the top-left menu dropdown -> **Create tenant**
 3. Fill in **Tenant Domain** with your app's name (e.g., `myicare`), select an appropriate **Region**, and click on **Create**
-4. Click on **Applications** on the left sidebar
-5. You should already see a "Default Application", click on its name
+4. Click on **Applications -> Applications** on the left sidebar to expand Applications submenu
+5. You should already see a "Default App", click on its name
 6. Fill in **Name** with the name of your choice (e.g., `My Icare`)
 7. Change **Application Type** to "Regular Web Application"
 8. Fill in **Allowed Callback URLs** with your application's callback URL (e.g., `https://myicare.herokuapp.com/users/auth/auth0/callback`)
@@ -19,17 +19,19 @@ An [Auth0](https://auth0.com/) account
 
 1. Login to https://auth0.com/
 2. On the left sidebar, choose **Branding -> Universal Login**
+3. Click on **Advanced Options** at the bottom of the page
 3. Select the **Login** tab
-4. Enable "Customize Login Page"
-5. Add the following to the `var lock = ` assignment configuration:
+4. Enable **Customize Login Page**
+5. Add the following at the end of `var lock = ` assignment configuration:
     ```js
-    defaultADUsernameFromEmailPrefix: false,
+    defaultADUsernameFromEmailPrefix: false, // This may be the last configuration
     additionalSignUpFields: [{
       name: "name",
       storage: "root",
       placeholder: "Name"
     }]
     ```
+  Ref: https://auth0.com/docs/libraries/lock/lock-configuration#additionalsignupfields-array-
 6. Click on **Save Changes**
 
 Ref:
@@ -58,4 +60,19 @@ authentication flow, but if you need it, these are the steps to follow:
 
 ## Local Development
 
-We suggest you to create a separate application for the development environment. Use `localhost:3000` as App base URL. Put your credentials in `config/settings/local.rb`.
+We suggest you to create a separate application for the development environment.
+
+- **Allowed Callback URLs** is by default `http://localhost:3000/users/auth/auth0/callback`
+- **Allowed Web Origins** is by default `http://localhost:3000`
+- Store your credentials in `config/settings/local.rb` or better in ENV variables referenced by `local.rb`
+  ```rb
+  # Example config/settings/local.rb
+
+  SimpleConfig.for :application do
+    group :auth0 do
+      set :domain, 'EXAMPLE-TENANT.REGION.auth0.com'
+      set :client_id, 'EXAMPLE-CLIENT-ID'
+      set :client_secret, 'EXAMPLE-CLIENT-SECRET'
+    end
+  end
+  ```
