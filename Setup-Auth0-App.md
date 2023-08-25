@@ -24,7 +24,7 @@ An [Auth0](https://auth0.com/) account
 4. Enable **Customize Login Page**
 5. Add the following at the end of `var lock = ` assignment configuration:
     ```js
-    defaultADUsernameFromEmailPrefix: false, // This may be the last configuration
+    defaultADUsernameFromEmailPrefix: false, // This may be the last entry in the default configuration
     additionalSignUpFields: [{
       name: "name",
       storage: "root",
