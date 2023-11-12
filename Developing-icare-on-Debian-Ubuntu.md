@@ -6,13 +6,13 @@ Ruby on Rails
 This guide has been tested on Ubuntu 22.04 (Jammy Jellyfish).
 
 ### Prerequisites
-```
+```bash
 sudo apt update && sudo apt upgrade -y
 sudo apt install -y gnupg2 libpq-dev software-properties-common git
 ```
 
 ### RVM and NVM
-```
+```bash
 gpg --keyserver keys.openpgp.org --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
 sudo apt-add-repository -y ppa:rael-gc/rvm
 sudo apt update && sudo apt install -y rvm
@@ -36,27 +36,27 @@ Ref:
 
 Install Node.js
 
-```
-nvm install 16
+```bash
+nvm install 20
 ```
 
 ### Yarn
 
 Install Yarn
 
-```
+```bash
 sudo npm install -g yarn
 ```
 
 ### Ruby
-```
-rvm install 3.1.2 --verify-downloads 1
-rvm use 3.1.2 --default
+```bash
+rvm install 3.2.2 --verify-downloads 1
+rvm use 3.2.2 --default
 ```
 
 
 ### RubyGems
-```
+```bash
 rvm rubygems current
 ```
 
@@ -73,7 +73,7 @@ Database
 ========
 
 ### Postgres & Geospatial extensions (PostGIS + GEOS)
-```
+```bash
 sudo apt install -y postgresql-14 postgresql-14-postgis-3 libgeos-dev
 ```
 
@@ -121,19 +121,19 @@ yarn install
 
 
 ### Configuration
-```
+```bash
 cp config/settings/local.rb.example config/settings/local.rb
 gedit config/settings/local.rb &
 ```
 
-Replace ```gedit``` with your editor
+Replace `gedit` with your editor
 
 1. Generate a new secret_token with ```rake secret``` and replace ```SECRET_TOKEN```
 2. [Configure a new facebook app for local development](https://github.com/diowa/icare/wiki/Setup-Facebook-App) and replace ```NAMESPACE```, ```FACEBOOK_APP_ID``` and ```FACEBOOK_SECRET```.
 
 
 ### Create database
-```
+```bash
 rake db:create
 rake db:migrate
 ```
@@ -145,8 +145,8 @@ At this point, you should be able to properly run icare with `rails s` command
 Optional Steps
 ==============
 
-### Heroku Toolbelt
-```
+### Heroku Toolbelt (not supported anymore)
+```bash
 sudo snap install --classic heroku
 heroku login
 ```
@@ -156,17 +156,16 @@ heroku login
 
 
 ### gitflow
-```
+```bash
 sudo apt install git-flow -y
 ```
 
-Run ```git flow init``` with default settings in the repository folder
+Run `git flow init` with default settings in the repository folder
 
 
 # RailsPanel
-```
+
 https://chrome.google.com/webstore/detail/railspanel/gjpfobpafnhjhbajcjgccbbdofdckggg
-```
 
 - - -
 
